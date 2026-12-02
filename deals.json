@@ -1,6 +1,11 @@
 {
-  "updated": "2026-12-02T19:40:00+09:00",
+  "updated": "2026-12-02T19:52:00+09:00",
   "deals": [
+    {
+      "id": "coupang-20261202-cjdonkatsu",
+      "type": "coupang",
+      "text": "🍱 [특가] CJ제일제당 꼬마 돈까스 400g (냉동)\n정가 9,980원 → 5,480원 (45%)\n100g당 1,370원 · 1kg 대용량과 거의 같은 단가\n한입 크기 · 에어프라이어 180도 8분\n로켓프레시 — 밤 12시 이전 주문 시 내일 새벽 7시 전 도착 (15,000원 이상 무료배송)\n👉 https://link.coupang.com/a/i9xOKUAM7o"
+    },
     {
       "id": "coupang-20261202-spamkimchibokkeumbap",
       "type": "coupang",
