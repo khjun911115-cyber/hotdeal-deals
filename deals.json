@@ -1,6 +1,11 @@
 {
-  "updated": "2026-12-04T10:15:00+09:00",
+  "updated": "2026-12-04T12:15:00+09:00",
   "deals": [
+    {
+      "id": "toss-20261204-pork",
+      "type": "toss",
+      "text": "🥩 [특가] 고기중독 한입삼겹살 500g×4팩 (총 2kg)\n정가 59,000원 → 18,990원 (67%, 기간할인 -40,010원·카드/쿠폰 조건 없음)\n100g당 950원 · 1팩(500g) 4,748원꼴 · 가위 필요 없는 한입 컷팅·HACCP 인증\n무료배송 · 내일 도착 예정(늦으면 보상) · 평점 4.5 (리뷰 5,280)\n👉 https://toss.shopping/_m/5CsWlsLw"
+    },
     {
       "id": "toss-20261204-fishkatsu",
       "type": "toss",
@@ -95,11 +100,6 @@
       "id": "coupang-20261202-tissue30",
       "type": "coupang",
       "text": "🧻 [특가] 깨끗한나라 벚꽃 3겹 27m×30롤\n정가 29,900원 → 와우 11,990원 (59%)\n롤당 약 400원 · 10m당 148원\n내일 도착\n👉 https://link.coupang.com/a/i80Riew980"
-    },
-    {
-      "id": "coupang-20261202-tapecleaner",
-      "type": "coupang",
-      "text": "🧹 [특가] 스카치브라이트 테이프 클리너 리필 7p (160mm×6m)\n정가 16,180원 → 와우 6,920원 (57%)\n리필 1롤당 약 990원\n내일 새벽 7시 전 도착\n👉 https://link.coupang.com/a/i89yhlSTjU"
     }
   ]
 }
